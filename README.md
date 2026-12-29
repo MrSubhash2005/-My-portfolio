@@ -40,17 +40,5 @@ Open the index.html file in a web browser to view the website locally.
 
 Make changes to the HTML, CSS, or JavaScript files using a code editor of your choice to customize the content and design according to your preferences.
 
-Save the changes and refresh the browser to see the updated website locally.
-
-License
-This project is licensed under the MIT License.
-
-Acknowledgments
-I would like to acknowledge the creators of the libraries and frameworks used in this project for their contributions to the open-source community.
-
-Particle.js: Vincent Garreau <br>
-Typed.js: Matt Boldt<br>
-Tilt.js: Gijs Rogé<br>
-Scroll Reveal: Julian Lloyd<br>
 Feel free to explore and modify the code to create your own personalized portfolio website. Enjoy showcasing your skills and experiences to the world!
 
